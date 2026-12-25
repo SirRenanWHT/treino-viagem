@@ -83,6 +83,10 @@ import { WorkoutStateService } from '../../services/workout-state.service';
             </div>
           }
 
+          <div class="mt-3 p-3 rounded-xl bg-brand-500/10 border border-brand-500/30 text-[11px] text-orange-200 leading-relaxed">
+            <strong>Modo offline automático:</strong> esta versão Angular já inclui <code>Service Worker</code> integrado. Basta abrir pelo link HTTPS e instalar na tela inicial — não é necessário baixar nenhum arquivo manualmente.
+          </div>
+
           <div class="mt-4 pt-4 border-t border-surface-800">
             <h3 class="text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">Backup dos seus dados</h3>
             <div class="grid grid-cols-2 gap-2">
