@@ -1,6 +1,6 @@
 # Treino de Viagem — A/B/C (Angular)
 
-Aplicação PWA em **Angular 19** + **Tailwind CSS v3** para acompanhamento de treino de viagem (Parcelas A, B e C) com foco em isometria, cronômetro de descanso e histórico salvo localmente (`localStorage`).
+Aplicação PWA em **Angular 21 (LTS)** + **Tailwind CSS v3** para acompanhamento de treino de viagem (Parcelas A, B e C) com foco em isometria, cronômetro de descanso e histórico salvo localmente (`localStorage`).
 
 ## Estrutura do projeto
 
@@ -10,6 +10,10 @@ Aplicação PWA em **Angular 19** + **Tailwind CSS v3** para acompanhamento de t
 - `src/app/components/` — Componentes standalone (cabeçalho, registro diário, cards de exercício, histórico/calendário, cronômetro fixo, modal PWA, modal de confirmação e toast).
 - `public/` — Manifesto PWA (`manifest.webmanifest`), favicon SVG e ícones PNG (`192x192`, `512x512`, maskable e Apple Touch Icon).
 - `ngsw-config.json` — Configuração do Service Worker oficial do Angular (`@angular/service-worker`).
+
+## Requisitos
+
+- Node.js `^20.19.0 || ^22.12.0 || ^24.0.0`
 
 ## Como rodar localmente
 
